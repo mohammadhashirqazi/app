@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"
+        integrity="sha256-OaVG6prZf4v69dPg6PhVattBXkcOWQB62pdZ3ORyrao=" crossorigin="anonymous"></script>
+</head>
+<body>
+    <p id="text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ad aut quidem voluptatum explicabo sit? Sed?</p>
+    <button class="showBtn">Show</button>
+    <button class="hideBtn">Hide</button>
+
+    <script>
+      $(document).ready(function () {
+            $(".hideBtn").click(function () {
+                $("#text").hide();
+            });
+
+            $(".showBtn").click(function () {
+                $("#text").show();
+            });
+        });
+    </script>
+</body>
+</html>
